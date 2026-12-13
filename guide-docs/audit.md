@@ -127,3 +127,8 @@ Follow the classroom G.U.I.D.E. workflow in `.kiro/steering/`. Before you write 
 - Claim filtering by status or date range (not in requirements)
 
 **Suggested for later:** In module 3b, the agent could check if a question mentions "my claims" or "my expenses" to decide when to call this tool instead of searching the handbook.
+
+## Commit, 2026-12-13T11:16:27Z
+**Student said:** "Proceed with the commit using this message: "Module 3a: Add get_my_expense_claims tool to MCP server""
+**Done:** Committed 8 files (1 modified, 7 created) with commit hash b3aeee8. Cleaned up temporary test files. Working directory left clean except for interview-checklist.md (unrelated to this module).
+**Decision:** Module 3a complete

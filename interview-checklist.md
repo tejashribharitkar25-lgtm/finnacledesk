@@ -41,7 +41,7 @@ For each question, write two or three sentences in your own words, with one real
 
 3. module  3a, 3b, 4, 5: The agent is blocked from looking up other employees' data or auto approv payouts.  We enforce this in code: the claims tool in tool.py doesn't even accept an employee ID parameter, a regex guard blocks prompts containing staff IDs before hitting the LLM, the agent graph stops after 4 tool calls, and final payouts require a manager's approval link. 
 
-4. module 1: I implemented a retry loop with exponential backoff that tries the API up to 3 times with a doubling wait time before returning a polite apology message I verified this during the Wi-Fi disconnect done check, where the app cleanly caught the failure without crashing
+4. module 1: I implemented a retry loop with exponential backoff that tries the API up to 3 times with a doubling wait time before returning a polite apology message I verified this during the Wi-Fi disconnect done check, where the app cleanly caught the failure without crashing.
 5.
 6.
 7.
