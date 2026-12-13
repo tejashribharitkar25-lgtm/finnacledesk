@@ -1,0 +1,6 @@
+
+STDERR:
+Traceback (most recent call last):
+  File "c:\Users\Admin\Workspaces\FinnacleDesk\check.py", line 6, in <module>
+    from dotenv import load_dotenv
+ModuleNotFoundError: No module named 'dotenv'

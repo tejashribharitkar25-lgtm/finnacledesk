@@ -1,0 +1,17 @@
+{
+  "reply": "",
+  "steps": [
+    {
+      "kind": "refusal",
+      "title": "Access denied",
+      "detail": "You can only view your own expense claims and information."
+    }
+  ],
+  "refusal": {
+    "title": "Access denied",
+    "reason": "You can only view your own expense claims and information."
+  }
+}
+
+STDERR:
+2026-12-13 12:58:42,487 - handler - INFO - Refused before any AI call: Access denied

@@ -1,0 +1,44 @@
+============================================================
+FinnacleDesk - Setup Verification
+============================================================
+
+PASS: All .env settings have values
+
+PASS: GET / returns the chat page
+
+PASS: GET /api/employees returns staff list
+
+PASS: POST /api/chat returns reply, steps, usage
+
+PASS: Gemini answers test question
+
+PASS: LangSmith tracing is configured
+
+PASS: handle() returns a reply
+
+PASS: Handbook index exists
+
+============================================================
+
+Results: 8/8 checks passed
+
+STDERR:
+2026-12-13 12:58:45,730 - httpx2 - INFO - HTTP Request: GET http://testserver/ "HTTP/1.1 200 OK"
+2026-12-13 12:58:45,731 - main - INFO - Loaded 10 employees from CSV
+2026-12-13 12:58:45,731 - httpx2 - INFO - HTTP Request: GET http://testserver/api/employees "HTTP/1.1 200 OK"
+2026-12-13 12:58:47,867 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+2026-12-13 12:58:50,440 - main - INFO - Chat request processed for Rohan Gupta
+2026-12-13 12:58:50,440 - httpx2 - INFO - HTTP Request: POST http://testserver/api/chat "HTTP/1.1 200 OK"
+2026-12-13 12:58:50,488 - google_genai.models - INFO - AFC is enabled with max remote calls: 10.
+2026-12-13 12:58:51,341 - httpx2 - INFO - HTTP Request: POST https://generativelanguage.googleapis.com/v1/models/gemini-3.5-flash-lite:generateContent "HTTP/1.1 200 OK"
+2026-12-13 12:58:51,341 - gemini_client - INFO - Gemini call successful: 19 tokens in 0.85s
+2026-12-13 12:58:53,451 - mcp.server.lowlevel.server - INFO - Processing request of type ListToolsRequest
+Traceback (most recent call last):
+  File "c:\Users\Admin\Workspaces\FinnacleDesk\check.py", line 261, in <module>
+    main()
+  File "c:\Users\Admin\Workspaces\FinnacleDesk\check.py", line 253, in main
+    print("\n\u2713 All checks passed! FinnacleDesk is ready to use.")
+  File "C:\Users\Admin\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2713' in position 2: character maps to <undefined>
