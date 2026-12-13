@@ -1,0 +1,3 @@
+PASS: Index has 12 rules
+PASS: Expected 12 rules: True
+PASS: Sample rule IDs: ['FIN-001', 'FIN-003', 'FIN-004']
