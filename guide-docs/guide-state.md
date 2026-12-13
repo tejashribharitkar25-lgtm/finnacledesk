@@ -1,6 +1,6 @@
 # Guide State - Module 2
 
-**Current stage:** Finish (preparing commit)
+**Current stage:** Complete
 
 ## Stages completed
 - [x] Start
@@ -8,6 +8,7 @@
 - [x] Execution plan
 - [x] Code generation plan
 - [x] Code and test run
+- [x] Finish
 
-## Stages remaining
-- [ ] Finish
+## Module 2 Complete
+Commit: 3cf5273 "Module 2: answers from the handbook"
