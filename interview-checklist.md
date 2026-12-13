@@ -39,9 +39,9 @@ For each question, write two or three sentences in your own words, with one real
 
 2. module 2, 6 : I verify answers by forcing the model to cite rule IDs from the handbook search, while code in handle() / validator.py strips out any made-up rule IDs not in the retrieved set. In Module 6 I ran automated evals to test edge cases across the system. My done check retrieved the top k=3 rules and passed eval cases.
 
-3. module  3a, 3b, 4, 5: The agent is blocked from looking up other employees' data or auto approv payouts.  We enforce this in code: the claims tool in tool.py doesn't even accept an employee ID parameter, a regex guard blocks prompts containing staff IDs before hitting the LLM, the agent graph stops after 4 tool calls, and final payouts require a manager's approval link. 
+3. module  3a, 3b, 4, 5: The agent is blocked from looking up other employees' data or auto approv payouts. We enforce this in code the claims tool in tool.py doesn't even accept an employee ID parameter, a regex guard blocks prompts containing staff IDs before hitting the LLM, the agent graph stops after 4 tool calls, and final payouts require a manager's approval link. 
 
-4. module 1: I implemented a retry loop with exponential backoff that tries the API up to 3 times with a doubling wait time before returning a polite apology message I verified this during the Wi-Fi disconnect done check, where the app cleanly caught the failure without crashing.
+4. module 1: I implemented a retry loop with exponential backoff that tries the API up to 3 times with a doubling wait time before returning a polite apology message I verified this during the Wifi disconnect done check, where the app cleanly caught the failure without crashing.
 5.
 6.
 7.
